@@ -1,35 +1,33 @@
-# Hello Schnelltek (Flask)
+# Flask Contact Management System
 
-Quick setup instructions for Windows (PowerShell).
+## 📌 Project Overview
 
-1. Create and activate a venv:
+This is a Flask-based web application that:
 
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-```
+- Stores contact form submissions in **SQLite database**
+- Uses **SQLAlchemy ORM**
+- Provides an **Admin Dashboard**
+- Supports **CRUD operations**
+- Follows **Git workflow with Pull Requests**
 
-2. Install dependencies:
+## 🛠️ Tech Stack
 
-```powershell
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-```
+- Python
+- Flask
+- SQLite
+- SQLAlchemy
+- HTML / Jinja2 Templates
 
-3. Run the app:
+## 🚀 Features
 
-```powershell
+- Contact form saves data to database
+- Admin page lists all messages
+- Delete functionality for records
+- Clean UI using template inheritance
+
+## ▶️ How to Run
+
+```bash
+pip install flask flask-sqlalchemy
 python app.py
 ```
-
-Open http://127.0.0.1:5000/ in your browser.
-
-VS Code tips:
-
-- Select the interpreter `.venv\Scripts\python.exe`.
-- Install the Python extension for debugging and linting.
-
-Git / GitHub:
-
-- Initialize repo: `git init`, `git add .`, `git commit -m "Initial Flask app"`.
-- Create a GitHub repo and add remote: `git remote add origin <url>` then `git push -u origin main`.

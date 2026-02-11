@@ -1,0 +1,36 @@
+{% extends "base.html" %} {% block title %}Admin Dashboard{% endblock %} {%
+block content %}
+<h1>Admin Dashboard — Contact Submissions</h1>
+
+<table
+  border="1"
+  cellpadding="8"
+  cellspacing="0"
+  style="width: 100%; margin-top: 20px"
+>
+  <tr style="background: #2c3e50; color: white">
+    <th>ID</th>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Message</th>
+    <th>Action</th>
+  </tr>
+
+  {% for user in users %}
+  <tr>
+    <td>{{ user.id }}</td>
+    <td>{{ user.name }}</td>
+    <td>{{ user.email }}</td>
+    <td>{{ user.message }}</td>
+    <td>
+      <a href="/delete/{{ user.id }}" style="color: red; text-decoration: none">
+        Delete
+      </a>
+    </td>
+  </tr>
+  {% endfor %}
+</table>
+
+{% if users|length == 0 %}
+<p style="margin-top: 20px; color: #777">No submissions yet.</p>
+{% endif %} {% endblock %}
